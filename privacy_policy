@@ -1,99 +1,84 @@
-Privacy Policy for TPOHousing
-Last Updated: 13/11/2024
-
+Privacy Policy for 2POHousing
+Last Updated: 20 April 2026
 1. Introduction
-Welcome to TPOHousing ("we," "us," "our"). We are committed to protecting your privacy and being transparent about how we handle your information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application, website, and related services (collectively, the "Service").
-
-By using our Service, you consent to the data practices described in this policy. If you do not agree with the terms, please do not access or use our Service.
-
+Welcome to 2POHousing ("we," "us," or "our"). We are committed to protecting your privacy and processing your personal data in a lawful, fair, and transparent manner.
+This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you use our mobile application, website, and related services (collectively, the "Service").
+By accessing or using our Service, you acknowledge that you have read and understood this policy. If you do not agree with it, please do not use the Service.
 2. Information We Collect
-We collect information that you provide directly to us and information about your use of our Service, which can be categorized as follows:
+We collect the following categories of personal data:
+A. Information You Provide Directly
 
-A. Personal Information You Provide:
-• Account Information: Name, email address, phone number, password, and profile picture when you create an account.
-• Tenant/Renter Information: For rental applications and inquiries, we may collect:
-  - Employment history, income, and salary details.
-  - Credit report and background check information (with your consent).
-  - Government-issued ID, Social Security Number (or equivalent).
-  - References and rental history.
-• Property Lister/Owner Information: If you list a property, we collect:
-  - Property address, description, photos, videos, and rental/sale price.
-  - Tax identification numbers, bank account, and payment details for receiving payments.
-  - Co-owner or authorized agent information.
-• Communication Data: Records of your communication with us, other users (e.g., tenants, landlords, agents), and any content you post on the Service.
-• Photos and Videos: When you upload property images, video tours, or document verification, we access your device's photo and video library with your explicit permission.
+Account Information: Name, email address, phone number, password, and profile picture.
+Tenant/Renter Information: Employment history, income details, references, rental history, government-issued ID, and (with your consent) credit or background check information.
+Property Owner/Lister Information: Property details (address, description, photos, videos, price), tax identification, bank account information for payments, and co-owner or agent details.
+Communication Data: Messages, chats, and content you post or share on the Service.
+Photos and Videos: Images and videos you upload for listings, document verification, profile pictures, or virtual tours.
 
-B. Information Collected Automatically:
-• Usage Data: We log information about your interaction with the Service, including properties you view or save, search queries, features you use, and the time and duration of your activities.
-• Device Information: IP address, browser type, operating system, device identifiers, and mobile network information.
-• Location Information: We may collect precise or approximate location information from your device to show you properties in your desired area, provide local market trends, and for fraud prevention. You can disable location services through your device settings.
+B. Information Collected Automatically
 
-C. Information from Third Parties:
-• We may receive information from credit bureaus, identity verification services, and background check providers (with your explicit consent).
-• We may receive information from social media platforms if you connect your account to ours.
-• We may receive information from partners, such as rental payment processors.
+Usage Data: Properties viewed, searches performed, features used, and session information.
+Device Information: IP address, device type, operating system, browser, and unique device identifiers.
+Location Information: Approximate or precise location to show relevant properties and market trends (you can disable this in your device settings).
 
+C. Information from Third Parties
+We may receive data from credit bureaus, background check providers, identity verification services, and payment processors — only with your explicit consent where required.
 3. Photo and Video Access (READ_MEDIA_IMAGES and READ_MEDIA_VIDEO Permissions)
-Our app requests access to your device's photo and video library (READ_MEDIA_IMAGES and READ_MEDIA_VIDEO permissions) exclusively for the following purposes:
+We request access to your device's photo and video library only for these specific purposes:
 
-• Property Listings: To allow you to select and upload photos and videos when creating or editing property listings.
-• Document Verification: To upload images of required documents for identity verification, rental applications, and background checks.
-• Profile Pictures: To set and update your profile picture.
-• Property Tours: To upload video walkthroughs and virtual tours of listed properties.
-• Communication: To share photos and videos with other users through our messaging system.
+Uploading photos and videos for property listings or edits.
+Uploading documents for identity verification and rental applications.
+Setting or updating your profile picture.
+Uploading video walkthroughs and virtual tours.
+Sharing media with other users via in-app messaging.
 
-How We Handle Your Media:
-• Selective Access: We only access specific photos and videos that you explicitly choose to share through the system file picker.
-• No Broad Scanning: We do not scan, read, or access your entire photo or video library without your specific consent for each upload action.
-• Limited Storage: Uploaded media is stored securely on our servers only for the duration necessary to provide our services.
-• User Control: You can revoke these permissions at any time through your device settings, though this may limit certain features.
+Our commitments regarding your media:
+
+We use the system file picker — you choose exactly which photos or videos to share.
+We do not scan or access your entire media library.
+Uploaded media is stored securely and retained only as long as necessary.
+You can revoke these permissions at any time in your device settings (this may affect certain features).
 
 4. How We Use Your Information
-We use the information we collect for the following purposes:
-• To Provide and Maintain the Service: Create and manage your account, process rental applications, facilitate listings, and connect buyers/tenants with sellers/landlords.
-• To Process Transactions: Facilitate rent payments, security deposits, and other financial transactions.
-• To Conduct Screening Checks: With your consent, conduct credit, background, and reference checks for tenancy applications.
-• To Communicate with You: Send you technical notices, security alerts, support messages, and property-related updates (e.g., new messages, viewing appointments).
-• For Marketing and Advertising: Send you promotional communications about properties, features, and offers that may interest you. You can opt-out of marketing communications at any time.
-• To Improve Our Service: Analyze user behavior to improve our features, user experience, and develop new products.
-• For Security and Fraud Prevention: Monitor and protect the security of our Service, users, and business.
+We process your personal data for the following lawful purposes:
+
+To create and manage your account and provide the Service (including matching tenants with properties).
+To process rental applications, listings, and financial transactions.
+To conduct screening checks (credit, background, references) only with your explicit consent.
+To communicate with you about account matters, inquiries, appointments, and support.
+To improve our Service through analysis of usage patterns.
+For marketing and promotional communications (you can opt out anytime).
+To detect fraud, ensure security, and comply with legal obligations.
 
 5. How We Share Your Information
-We may share your information in the following situations:
-• Between Users: To facilitate rentals and sales, we share your contact information, application details, and property photos/videos between prospective tenants/renters and landlords/agents.
-• With Service Providers: We share data with trusted third parties who perform services on our behalf, such as:
-  - Payment processors (e.g., Stripe, Plaid).
-  - Credit and background check services (e.g., TransUnion, Experian).
-  - Cloud hosting providers, customer support, and analytics services.
-  - Image and video processing services for optimization.
-• For Legal Reasons: We may disclose information if required by law, subpoena, or to protect the rights, property, or safety of our users, the public, or TPOHousing.
-• Business Transfers: In connection with a merger, sale, or acquisition of all or part of our business.
+We may share your personal data in the following situations:
 
-6. Your Rights and Choices
-You have certain rights regarding your personal data:
-• Access and Correction: You can access and update your personal information through your account settings.
-• Deletion: You can request the deletion of your account and personal data, subject to certain legal obligations we may have to retain it.
-• Marketing Opt-Out: You can unsubscribe from our marketing emails via the link in the email or your account settings.
-• Location Controls: You can enable or disable location services through your device settings.
-• Media Access Controls: You can manage photo and video permissions through your device settings.
-• Tenant Screening: You have the right to consent before we run a credit or background check.
+With other users: Limited contact and application details are shared between tenants and landlords/agents to facilitate rentals and viewings.
+With service providers: Trusted third parties such as payment processors, cloud hosting providers, background check services, and analytics tools.
+For legal reasons: When required by law, court order, or to protect the rights and safety of users or 2POHousing.
+Business transfers: In the event of a merger, acquisition, or sale of our business.
 
+We do not sell your personal data to third parties.
+6. Your Rights as a Data Subject
+Under applicable data protection laws (including Tanzania's Personal Data Protection Act), you have the right to:
+
+Access and obtain a copy of your personal data.
+Correct inaccurate or incomplete data.
+Request deletion of your data (subject to legal retention requirements).
+Object to or restrict certain processing.
+Withdraw consent where processing is based on consent.
+Opt out of marketing communications.
+
+To exercise these rights, please contact us using the details below. We will respond within the timeframes required by law.
 7. Data Security
-We implement robust security measures designed to protect your personal information from unauthorized access, alteration, and disclosure. All sensitive data (like financial information and uploaded media) is encrypted during transmission and storage. However, no internet transmission is 100% secure, and we cannot guarantee absolute security.
-
+We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, loss, alteration, or disclosure. However, no method of transmission or storage is 100% secure.
 8. Data Retention
-We retain your personal information only for as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required or permitted by law (e.g., for tax, legal, or regulatory purposes). Property photos and videos are retained while listings remain active and for a reasonable period thereafter for dispute resolution purposes.
-
+We retain your personal data only for as long as necessary to fulfill the purposes for which it was collected or as required by applicable law (e.g., accounting, tax, or legal obligations). Property photos and videos are kept while the listing is active and for a reasonable period afterward for dispute resolution.
 9. Children's Privacy
-Our Service is not intended for individuals under the age of 16, and we do not knowingly collect data from them.
-
-10. International Transfers
-Your information may be processed in countries other than your own. We will ensure appropriate safeguards are in place to protect your data in accordance with this Privacy Policy.
-
+Our Service is not intended for children under the age of 18. We do not knowingly collect or process personal data from children under 18 without verifiable parental or guardian consent, as required under Tanzanian law. If we become aware that we have collected data from a child under 18 without such consent, we will take steps to delete it.
+10. International and Cross-Border Data Transfers
+Your data may be processed in countries outside Tanzania (including other East African countries where we operate). We ensure that appropriate safeguards are in place for any cross-border transfer of personal data in accordance with the Personal Data Protection Act and other applicable laws.
 11. Changes to This Privacy Policy
-We may update this policy periodically. We will notify you of any material changes by posting the new policy on this page and updating the "Last Updated" date. For significant changes affecting how we handle your photos, videos, or other sensitive data, we will provide additional notice through the Service or via email.
-
+We may update this policy from time to time. The "Last Updated" date at the top will be revised accordingly. We will notify you of material changes through the Service or by other reasonable means.
 12. Contact Us
-If you have any questions about this Privacy Policy, our use of your photos and videos, or your data rights, please contact us at:
-
-Email: info@tpohousing.com
+If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us at:
+Email: info@2pohousing.com
